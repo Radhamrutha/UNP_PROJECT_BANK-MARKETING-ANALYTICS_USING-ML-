@@ -14,4 +14,5 @@ For modelling I built and tested three classification models: Logistic Regressio
 The comparison showed that Random Forest was the model. Its top result used a 70:30 train-test split. It reached 93.36% accuracy, 70.02% precision, 34.15% recall, 45.96% F1-score and 0.9331 ROC-AUC. The confusion matrix showed that the model got non‑subscribers right and it also found many true subscribers.
 
 Overall this project gave me hands‑on experience with data preprocessing, exploratory data analysis, classification modelling, model evaluation and train-test split experimentation using Python and machine learning. It showed how machine learning can help banks spot customers improve campaign targeting, cut waste on unlikely customers and back smarter data‑driven marketing decisions.
+
 PROJECT FILE: https://drive.google.com/drive/folders/1U9gAvkmgoLSmT4b1Ikrk32foCvffiVsg
