@@ -9,7 +9,7 @@ Next I performed Exploratory Data Analysis (EDA) to learn about customer charact
 
 Another important part of this project was looking at campaign‑related factors. I examined how customers responded to different contact methods and campaign months. These analyses helped me spot patterns, in customer responses. Gave me a better understanding of what makes a campaign successful.
 
-For modelling I built and tested three classification models: Logistic Regression, Decision Tree and Random Forest. To see how stable the models were I tried four train-test split ratios: 70:30, 75:25, 80:20 and 85:15**. That gave me 12 model evaluations. I compared them with Accuracy, Precision, Recall, F1-Score and ROC-AUC.
+For modelling I built and tested three classification models: Logistic Regression, Decision Tree and Random Forest. To see how stable the models were I tried four train-test split ratios: 70:30, 75:25, 80:20 and 85:15. That gave me 12 model evaluations. I compared them with Accuracy, Precision, Recall, F1-Score and ROC-AUC.
 
 The comparison showed that Random Forest was the model. Its top result used a 70:30 train-test split. It reached 93.36% accuracy, 70.02% precision, 34.15% recall, 45.96% F1-score and 0.9331 ROC-AUC. The confusion matrix showed that the model got non‑subscribers right and it also found many true subscribers.
 
